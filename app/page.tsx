@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import { Menu } from "lucide";
 
 const rise = {
   hidden: { opacity: 0, y: 24 },
@@ -136,10 +137,17 @@ export default function Home() {
             onClick={() => setMobileMenuOpen((open) => !open)}
           >
             <span className="sr-only">{mobileMenuOpen ? "Close menu" : "Open menu"}</span>
-            <span aria-hidden="true" className="flex w-5 flex-col gap-1.5">
-              <span className={`h-px w-full bg-current transition-transform ${mobileMenuOpen ? "translate-y-[4px] rotate-45" : ""}`} />
-              <span className={`h-px w-full bg-current transition-opacity ${mobileMenuOpen ? "opacity-0" : ""}`} />
-              <span className={`h-px w-full bg-current transition-transform ${mobileMenuOpen ? "-translate-y-[4px] -rotate-45" : ""}`} />
+            <span aria-hidden="true" className="relative block h-5 w-5">
+              <img
+                src="/menu.svg"
+                alt=""
+                className={`absolute inset-0 h-5 w-5 transition-all duration-200 ${mobileMenuOpen ? "rotate-90 scale-75 opacity-0" : "rotate-0 scale-100 opacity-100"}`}
+              />
+              <img
+                src="/x.svg"
+                alt=""
+                className={`absolute inset-0 h-5 w-5 transition-all duration-200 ${mobileMenuOpen ? "rotate-0 scale-100 opacity-100" : "-rotate-90 scale-75 opacity-0"}`}
+              />
             </span>
           </button>
         </div>
@@ -161,8 +169,7 @@ export default function Home() {
           Save your seat
         </a>
 
-        {mobileMenuOpen && (
-          <nav id="mobile-navigation" aria-label="Mobile navigation" className="absolute inset-x-4 top-full mt-2 grid gap-1 rounded-sm border border-[#d8d5c8] bg-ivory p-3 shadow-lg md:hidden">
+        <nav id="mobile-navigation" aria-label="Mobile navigation" hidden={!mobileMenuOpen} className="absolute inset-x-4 top-full mt-2 grid gap-1 rounded-sm border border-[#d8d5c8] bg-ivory p-3 shadow-lg md:hidden">
             {[
               ["Our story", "#story"],
               ["Event Details", "#event-details"],
@@ -178,8 +185,7 @@ export default function Home() {
             <a href="#rsvp" onClick={() => setMobileMenuOpen(false)} className="mt-1 rounded-full bg-sage px-4 py-3 text-center text-[10px] uppercase tracking-[.17em] text-ivory transition hover:bg-[#52684d]">
               Save your seat
             </a>
-          </nav>
-        )}
+        </nav>
         </div>
       </header>
       
