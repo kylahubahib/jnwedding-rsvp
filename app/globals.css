@@ -8,6 +8,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-sage: #738a6e;
+  --color-terracotta: #702b24;
+  --color-ivory: #FFFFE3;
+  --color-beige: #f4f0e6;
   --font-sans: Arial, Helvetica, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
