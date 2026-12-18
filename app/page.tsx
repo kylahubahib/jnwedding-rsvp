@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { Menu } from "lucide";
+import { Menu, X } from "lucide-react";
 
 const rise = {
   hidden: { opacity: 0, y: 24 },
@@ -138,15 +138,11 @@ export default function Home() {
           >
             <span className="sr-only">{mobileMenuOpen ? "Close menu" : "Open menu"}</span>
             <span aria-hidden="true" className="relative block h-5 w-5">
-              <img
-                src="/menu.svg"
-                alt=""
-                className={`absolute inset-0 h-5 w-5 transition-all duration-200 ${mobileMenuOpen ? "rotate-90 scale-75 opacity-0" : "rotate-0 scale-100 opacity-100"}`}
-              />
-              <img
-                src="/x.svg"
-                alt=""
-                className={`absolute inset-0 h-5 w-5 transition-all duration-200 ${mobileMenuOpen ? "rotate-0 scale-100 opacity-100" : "-rotate-90 scale-75 opacity-0"}`}
+              <Menu size={24} 
+              className={`absolute inset-0 h-5 w-5 text-sage transition-all duration-200 ${mobileMenuOpen ? "rotate-90 scale-75 opacity-0" : "rotate-0 scale-100 opacity-100"}`}
+              /> 
+              <X size={24}
+                className={`absolute inset-0 h-5 w-5 text-sage transition-all duration-200 ${mobileMenuOpen ? "rotate-0 scale-100 opacity-100" : "-rotate-90 scale-75 opacity-0"}`}
               />
             </span>
           </button>
