@@ -297,8 +297,7 @@ export default function Home() {
       </section>
       
       {/* Event Details */}
-      <section id="event-details" className="relative overflow-hidden bg-[#f0eee4] px-7 py-10 md:px-12 md:py-15">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-10 bottom-0 font-serif text-[200px] leading-none text-[#dfe0d1]/60">✳</div>
+      <section id="event-details" className="relative overflow-hidden px-7 py-10 md:px-12 md:py-15">
         <div className="relative mx-auto max-w-5xl text-center">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.35 }} variants={rise}>
             <p className="eyebrow">A day to remember</p>
@@ -321,7 +320,7 @@ export default function Home() {
       </section>
       
       {/* Wedding Program */}
-      <section id="program" className="relative overflow-hidden bg-[#eeebdf] px-7 py-10 md:px-12 md:py-15">
+      <section id="program" className="relative overflow-hidden px-7 py-10 md:px-12 md:py-15">
         <div aria-hidden="true" className="pointer-events-none absolute -left-14 top-24 font-serif text-[220px] leading-none text-[#dfe0d1]/60">✳</div>
         <div className="relative mx-auto max-w-5xl">
           <div className="mx-auto grid w-full max-w-2xl grid-cols-1">
@@ -346,8 +345,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="entourage" className="relative overflow-hidden bg-ivory px-7 py-10 md:px-12 md:py-15">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-8 top-8 font-serif text-[190px] leading-none text-[#dfe3d6]/70">❧</div>
+      <section id="entourage" className="relative overflow-hidden px-7 py-10 md:px-12 md:py-15">
+        
         <div className="relative mx-auto max-w-5xl">
           <div className="mb-14 text-center">
             <p className="eyebrow">Our dearest friends</p>
@@ -379,7 +378,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="faq" className="bg-[#e9e5d8] px-7 py-10 md:px-12 md:py-15">
+      <section id="faq" className=" px-7 py-10 md:px-12 md:py-15">
         <div className="mx-auto max-w-4xl">
           <div className="mb-10 text-center">
             <p className="eyebrow">A few little details</p>
@@ -387,7 +386,7 @@ export default function Home() {
           </div>
           <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
             {faqs.map((item, index) => (
-              <motion.article key={item.question} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.35 }} variants={rise} className="bg-beige p-7 md:p-8">
+              <motion.article key={item.question} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.35 }} variants={rise} className="bg-beige/40 p-7 md:p-8">
                 <span className="font-serif text-sm italic text-terracotta">0{index + 1} /</span>
                 <h3 className="mt-5 font-serif text-xl leading-tight text-[#344638]">{item.question}</h3>
                 <p className="mt-4 text-sm leading-7 text-[#696b60]">{item.answer}</p>
@@ -398,7 +397,7 @@ export default function Home() {
       </section>
 
       <section id="rsvp" className="relative px-6 py-10 md:px-12 md:py-15">
-        <div className="pointer-events-none absolute left-[8%] top-10 hidden font-serif text-7xl italic text-[#dcd8c9] md:block">✳</div>
+       
         <div className="mx-auto max-w-2xl text-center">
           <p className="eyebrow">Kindly reply by May 20</p>
           <h2 className="mt-4 font-serif text-3xl text-[#344638] sm:text-4xl md:text-5xl">Will you join us?</h2>
